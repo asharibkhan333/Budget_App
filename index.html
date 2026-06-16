@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget App</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script defer src="./app.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="top-section">
+            <div class="card">
+                <h3>Budget</h3>
+                <input type="number" id="budget-input" placeholder="Enter Total Amount">
+                <button id="set-budget">Set Budget</button>
+            </div>
+            <div class="card">
+                <h3>Expenses</h3>
+                <input type="text" id="product-title" placeholder="Enter Title of Product">
+                <input type="number" id="product-cost" placeholder="Enter Cost of Product">
+                <button id="check-amount">Check Amount</button>
+            </div>
+        </div>
+
+        <div class="summary">
+            <div>
+                <h4>Total Budget</h4>
+                <p id="total-budget">0</p>
+            </div>
+            <div>
+                <h4>Expenses</h4>
+                <p id="total-expenses">0</p>
+            </div>
+            <div>
+                <h4>Balance</h4>
+                <p id="balance">0</p>
+            </div>
+        </div>
+
+        <div class="card expense-list">
+            <h3>Expense List</h3>
+            <div id="expense-list-container"> No Expense List</div>
+        </div>
+    </div>
+
+    
+</body>
+</html>
